@@ -1,7 +1,7 @@
-# FitTrack Pro - Personal Fitness Dashboard
+# FiTrack Pro - Personal Fitness Dashboard
 
 <p align="center">
-   <img src="frontend/src/assets/FiTrackLogo.png" alt="FitTrack Pro Logo" width="300" />
+   <img src="frontend/src/assets/FiTrackLogo.png" alt="FiTrack Pro Logo" width="300" />
 </p>
 
 <div align="center">
@@ -39,7 +39,7 @@
 
 ## Overview
 
-**FitTrack Pro** is a full-stack personal fitness dashboard that solves the problem of scattered workout tracking. It brings exercises, workout plans, progress measurements, and health statistics into one focused, modern interface.
+**FiTrack Pro** is a full-stack personal fitness dashboard that solves the problem of scattered workout tracking. It brings exercises, workout plans, progress measurements, and health statistics into one focused, modern interface.
 
 Built as part of the **DevNet & Automation** curriculum, this project demonstrates:
 
@@ -168,7 +168,7 @@ flowchart TB
 
         subgraph DATA["Data & External Services"]
             direction LR
-            DB[("SQLite Database<br/>fittrack.db<br/>Users • Plans • Progress • Favorites")]
+            DB[("SQLite Database<br/>FiTrack.db<br/>Users • Plans • Progress • Favorites")]
             API["WorkoutX API<br/>1,300+ Exercises<br/>GIF Animations"]
         end
 
@@ -194,7 +194,7 @@ flowchart TB
 ## Project Structure
 
 ```
-fittrack-pro/
+FiTrack-pro/
 ├── backend/
 │   ├── app/
 │   │   ├── __init__.py
@@ -273,8 +273,8 @@ fittrack-pro/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/HoussemEddineChaouch/fittrack-pro.git
-cd fittrack-pro
+git clone https://github.com/HoussemEddineChaouch/FiTrack-pro.git
+cd FiTrack-pro
 
 # 2. Run the automated deploy script
 bash deploy.sh
@@ -413,7 +413,7 @@ curl -X POST http://localhost:8000/api/plans \
 Create `backend/.env`:
 
 ```env
-DATABASE_URL=sqlite:///./fittrack.db
+DATABASE_URL=sqlite:///./FiTrack.db
 SECRET_KEY=your-secret-key-change-in-production-minimum-32-chars
 WORKOUT_API_KEY=wx_your_api_key_here
 ```
@@ -426,8 +426,8 @@ WORKOUT_API_KEY=wx_your_api_key_here
 
 | Service             | Base Image       | Port | Role                  |
 | ------------------- | ---------------- | ---- | --------------------- |
-| `fittrack-backend`  | python:3.11-slim | 8000 | FastAPI REST API      |
-| `fittrack-frontend` | nginx:alpine     | 3000 | React app + API proxy |
+| `FiTrack-backend`  | python:3.11-slim | 8000 | FastAPI REST API      |
+| `FiTrack-frontend` | nginx:alpine     | 3000 | React app + API proxy |
 
 ### Docker Commands
 
